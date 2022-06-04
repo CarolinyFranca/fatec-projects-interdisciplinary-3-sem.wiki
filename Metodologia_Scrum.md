@@ -1,6 +1,6 @@
 # Daily Scrum
 
-Daily Scrum é uma reunião diária, onde se dissemina o que foi feito no dia anterior, identifica impedimentos e prioriza o trabalho a ser realizado no dia. Não seguimos essa prática á risca, já que não nos encontrávamos presencialmente, mas regularmente realizávamos troca de mensagens pela plataforma WhatsApp onde informávamos os progressos ou falhas cotidianas e determinávamos se ainda faltava algo ou poderia ser melhorado. 
+Daily Scrum é uma reunião diária, onde se dissemina o que foi feito no dia anterior, identifica impedimentos e prioriza o trabalho a ser realizado no dia. Realizamos essa prática presencialmente quatro vezes por semana e regularmente de forma virtual, pois realizávamos troca de mensagens pela plataforma WhatsApp onde informávamos os progressos ou falhas cotidianas e determinávamos se ainda faltava algo ou poderia ser melhorado, além de reuniões via discord para assuntos que ficaram em aberto e precisavam de solução imediata. 
 
 # Product Backlog
 
@@ -12,7 +12,7 @@ O Product Owner é quem determina as tarefas necessárias para a entrega do Prod
 
 # Scrum Master
 
-O Scrum Master é aquele que fica responsável por fazer com que todos sigam a metodologia Scrum, que auxilia a equipe para que as pessoas não se sobrecarreguem e é responsável pela Daily Scrum, portanto é ele quem remove as barreiras levantadas nela. Também tivemos alguém para ocupar essa função, por mais que não tenhamos seguido a Daily Scrum cotidianamente, quando realizadas era sempre essa pessoa que a inicializava e procurava sempre manter todos os menos desgastados possível, que resolvia as barreiras e tentava manter todos calmos sem perder a desenvoltura do projeto.
+O Scrum Master é aquele que fica responsável por fazer com que todos sigam a metodologia Scrum, que auxilia a equipe para que as pessoas não se sobrecarreguem e é responsável pela Daily Scrum, portanto é ele quem remove as barreiras levantadas nela. Também tivemos alguém para ocupar essa função, pois quando realizadas as daily's, era sempre essa pessoa que a inicializava e procurava sempre manter todos os menos desgastados possível, que resolvia as barreiras e tentava manter todos calmos sem perder a desenvoltura do projeto.
 
 # Sprints
 
