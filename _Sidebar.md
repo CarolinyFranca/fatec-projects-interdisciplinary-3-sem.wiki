@@ -1,1 +1,0 @@
-# Escopo e Visão Geral
