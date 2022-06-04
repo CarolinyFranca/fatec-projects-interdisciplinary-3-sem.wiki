@@ -1,6 +1,0 @@
-# Escopo:
-
-
-
-
-# Visão Geral:
