@@ -4,7 +4,8 @@ Daily Scrum é uma reunião diária, onde se dissemina o que foi feito no dia an
 
 # Product Backlog
 
-Product Backlog é uma lista de todas as funcionalidades desejadas em um produto, definida pelo Product Owner. Nosso Product Backlog é o meio que utilizamos para levar nosso usuário para a plataforma WhatsApp, que no caso foi por meio de um link em formato de botão, que quando clicado, enviamos os usuários para a API da plataforma. Antes disso também são realizados um cadastro para login e um formulário para que então sejam disponibilizados os botões com links para os usuários, vale ressaltar que os links são disponibilizados de acordo com as respostas do formulário. 
+Product Backlog é uma lista de todas as funcionalidades desejadas em um produto, definida pelo Product Owner. Nosso Product Backlog é um site que visa orientar o usuário que se encontra com problemas de saúde, levando quais sintomas estão presentes no momento, e com base nas informações inseridas, fornecer possíveis diagnósticos, matérias relacionadas aos diagnósticos e informações de profissionais de saúde mais próximo.			
+Em resumo, seu objetivo é reduzir dúvidas sobre determinado sintoma que o usuário venha a sentir, assim garantido que o mesmo busque instruções médicas de maneira adequada e saiba como agir em situações emergenciais.
 
 # Product Owner
 
@@ -16,15 +17,14 @@ O Scrum Master é aquele que fica responsável por fazer com que todos sigam a m
 
 # Sprints
 
-As Sprints são um ciclo de desenvolvimento do Scrum, que podem ser feitas entre 2 e 4 semanas. Optamos por realizar as Sprints a cada 2 semanas, onde expúnhamos o que havíamos feito nesse meio tempo e o que não conseguíamos fazer, eram delegadas novas tarefas para os próximos 15 dias de acordo com as facilidades de cada integrante, visando assim a entrega mais rápida e eficiente possível.
+As Sprints são um ciclo de desenvolvimento do Scrum, que podem ser feitas entre 2 e 4 semanas. Optamos por realizar as Sprints 1 vez por semana, onde expúnhamos o que havíamos feito nesse meio tempo e o que não conseguíamos fazer, eram delegadas novas tarefas para a próxima semana de acordo com as facilidades de cada integrante, visando assim a entrega mais rápida e eficiente possível.
 
 # Equipe
 
-Caroliny – Trabalhou na organização de desenvolvimentos, agrupando-os junto aos diagramas e micro-documentações produzidas pela equipe e transcrevendo-os em uma documentação formal em formato de Wiki, dispondo-a junto ao Github.
+Caroliny – Trabalhou na organização de desenvolvimentos, criando uma documentação formal em formato de Wiki, dispondo-a junto ao Github. Também atuou como Scrum Master, dando os primeiros passos na implementação da metodologia no projeto e na organização das sprints.
 
-Gustavo – Atuou como desenvolvedor e product owner, organizando as demandas de desenvolvimento, criando a arquitetura do sistema e desenvolvendo-o usando o framework Laravel, além de também criar os diagramas necessários para o projeto.
+Jamile – Atuou como designer gráfica, criando toda a interface das telas do sistema e sua marca, desenvolveu-a usando o framework figma.
 
-Jonatas – Trabalhou no apoio ao desenvolvimento do banco de dados, lidando com a modelagem e as verificações de estabilidade e formas normais do mesmo.
+Jonatas – Atuou como desenvolvedor front-end, criando as interfaces gráficas da aplicação utilizando o framework VueJS, além de também criar os diagramas necessários para o projeto.
 
-Paula – Atuou na organização das sprints, e como Scrum Master deu os primeiros passos na implementação da metodologia no projeto, também promovendo ações no desenvolvimento das iterações de marketing e comunicação.
-
+Karen – Atuou como desenvolvedora back-end e product owner, organizando as demandas de desenvolvimento, criando a arquitetura do sistema e desenvolvendo-o usando o framework CodeIgniter 4.
