@@ -4,8 +4,8 @@ Daily Scrum é uma reunião diária, onde se dissemina o que foi feito no dia an
 
 # Product Backlog
 
-Product Backlog é uma lista de todas as funcionalidades desejadas em um produto, definida pelo Product Owner. Nosso Product Backlog é um site que visa orientar o usuário que se encontra com problemas de saúde, levando quais sintomas estão presentes no momento, e com base nas informações inseridas, fornecer possíveis diagnósticos, matérias relacionadas aos diagnósticos e informações de profissionais de saúde mais próximo.			
-Em resumo, seu objetivo é reduzir dúvidas sobre determinado sintoma que o usuário venha a sentir, assim garantido que o mesmo busque instruções médicas de maneira adequada e saiba como agir em situações emergenciais.
+Product Backlog é uma lista de todas as funcionalidades desejadas em um produto, definida pelo Product Owner.
+Nosso Product Backlog é um site que visa orientar o usuário que se encontra com problemas de saúde, solicitando quais sintomas o mesmo sente no presente momento, e com base nas informações inseridas, fornecer possíveis diagnósticos, notícias relacionadas à esses diagnósticos e informações de profissionais de saúde próximo ao usuário, garantido que o mesmo busque instruções médicas de maneira adequada e saiba como agir em situações emergenciais.
 
 # Product Owner
 
